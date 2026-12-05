@@ -38,4 +38,4 @@ npm run dev
 3. Build command: `npm run build`. Deploy command: `npx wrangler deploy`. Leave the rest as is.
 4. Every push to the main branch updates the site.
 
-If your live address is different from `https://story-store.pages.dev`, change `site` in `astro.config.mjs` so the share image and canonical link point to the right place.
+If your live address is different from `https://story-store.matryx.workers.dev`, change `site` in `astro.config.mjs` so the share image and canonical link point to the right place.
