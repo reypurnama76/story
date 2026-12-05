@@ -1,5 +1,5 @@
 {
-  "name": "story-store",
+  "name": "story",
   "compatibility_date": "2026-12-01",
   // Builds the Astro site before every deploy, so "npx wrangler deploy" works on its own.
   "build": { "command": "npm run build" },

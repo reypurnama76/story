@@ -28,9 +28,9 @@ npm run dev
 ### Option A: upload the ready-made zip (no GitHub)
 1. Open dash.cloudflare.com in your phone browser and sign in.
 2. Go to Workers & Pages, tap Create, choose Pages, then "Upload assets".
-3. Name the project `story-store` and tap Create project.
+3. Name the project `story` and tap Create project.
 4. Upload the file `STORY website (upload).zip` and tap Deploy site.
-5. Your site is live at `https://story-store.pages.dev` (or the name Cloudflare shows).
+5. Your site is live at `https://story.pages.dev` (or the name Cloudflare shows).
 
 ### Option B: GitHub (deploys again on every update)
 1. Push this folder to a GitHub repository.
@@ -38,4 +38,4 @@ npm run dev
 3. Build command: `npm run build`. Deploy command: `npx wrangler deploy`. Leave the rest as is.
 4. Every push to the main branch updates the site.
 
-If your live address is different from `https://story-store.matryx.workers.dev`, change `site` in `astro.config.mjs` so the share image and canonical link point to the right place.
+If your live address is different from `https://story.matryx.workers.dev`, change `site` in `astro.config.mjs` so the share image and canonical link point to the right place.
